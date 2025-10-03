@@ -69,7 +69,7 @@ public class Main {
 
         boolean match = false;
         for(int i= 0; i<vehicleCount; i++) {
-            if (inventory[i].getMakeModel().equalsIgnoreCase(searchModel)) {
+            if (inventory[i].getMakeModel().toLowerCase().contains(searchModel.toLowerCase())) {
                 System.out.println(inventory[i]);
                 match = true;
             }
@@ -119,6 +119,8 @@ public class Main {
             System.out.println("Inventory is currently full and cannot add more vehicles at the moment.");
             return;
         }
+        //endregion
+
 
         System.out.println("Enter vehicle ID: ");
         long vehicleId = scanner.nextLong();
