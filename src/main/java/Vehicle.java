@@ -54,4 +54,14 @@ public class Vehicle {
         this.price = price;
     }
 //endregion
+
+    public String toString() {
+        return "\nVehicle ID: " + vehicleId +
+                "\nMake/Model: " + makeModel +
+                "\nColor: " + color +
+                "\nOdometer: " + odometerReading +
+                "\nPrice: $" + price;
+
+    }
+
 }
