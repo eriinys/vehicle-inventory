@@ -66,7 +66,6 @@ public class Main {
     private static void searchByMakeModel(Scanner scanner) {
         System.out.println("Enter make/model: ");
         String searchModel = scanner.nextLine();
-
         boolean match = false;
         for(int i= 0; i<vehicleCount; i++) {
             if (inventory[i].getMakeModel().toLowerCase().contains(searchModel.toLowerCase())) {
