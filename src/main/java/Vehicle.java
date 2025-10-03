@@ -5,38 +5,53 @@ public class Vehicle {
     private int odometerReading;
     private float price;
 
-    public Vehicle () {
-        this.vehicleId = vehicleID;
+    public Vehicle(long vehicleId, String makeModel, String color, int odometerReading, float price) {
+        this.vehicleId = vehicleId;
         this.makeModel = makeModel;
         this.color = color;
         this.odometerReading = odometerReading;
         this.price = price;
     }
-}
 
-//region getters
-public long getVehicleId() {
-    return vehicleId;}
-public void setVehicleID(int vehicleID) {
-    this.vehicleID = vehicleID;}
+    //region getters
+    public long getVehicleId() {
+        return vehicleId;
+    }
 
-public String getMakeModel() {
-    return makeModel;}
-public void setMakeModel(String makeModel) {
-    this.makeModel = makeModel;}
+    public void setVehicleId(int vehicleID) {
+        this.vehicleId = vehicleID;
+    }
 
-public String getColor() {
-    return color;}
-public void setColor() {
-    this.color = color;}
+    public String getMakeModel() {
+        return makeModel;
+    }
 
-public int getOdometerReading() {
-    return otometerReading;}
-public void setOdometerReading() {
-    this.odometerReading;}
+    public void setMakeModel(String makeModel) {
+        this.makeModel = makeModel;
+    }
 
-public float getPrice() {
-    return price;}
-public void setPrice(){
-    this.price = price;}
+    public String getColor() {
+        return color;
+    }
+
+    public void setColor(String color) {
+        this.color = color;
+    }
+
+    public int getOdometerReading() {
+        return odometerReading;
+    }
+
+    public void setOdometerReading(int odometerReading) {
+        this.odometerReading = odometerReading;
+    }
+
+    public float getPrice() {
+        return price;
+    }
+
+    public void setPrice(float price) {
+        this.price = price;
+    }
 //endregion
+}
